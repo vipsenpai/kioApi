@@ -85,9 +85,9 @@
     "mpd_url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Sony_SD_MOB/WDVLive/index.mpd",
     "license_url": "041a2752e99f5c6c8d4835fe221e16de:73bc7d13c8beb7aa7f798e717544e005",
     "headers": {
-      "cookie": "__hdnea__=st=1797440228~exp=1797461828~acl=/*~hmac=e2abfecee2caa7c38ea3b7663cc3e92ff5abf9d9fe96c390ae94ef1e34cd24f2"
+      "cookie": ""
     },
-    "expires_in": "1797461828"
+    "expires_in": ""
   },
   {
     "type": "dash",
@@ -130,9 +130,9 @@
     "mpd_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Sony_SAB_BTS/WDVLive/index.mpd",
     "license_url": "ba4d9b38517552de9654d3652d27933b:31e7cbf3d289d3116386457ed8bac3a2",
     "headers": {
-      "cookie": "__hdnea__=st=1797440228~exp=1797461828~acl=/*~hmac=e2abfecee2caa7c38ea3b7663cc3e92ff5abf9d9fe96c390ae94ef1e34cd24f2"
+      "cookie": ""
     },
-    "expires_in": "1797461828"
+    "expires_in": ""
   },
   {
     "type": "dash",
@@ -190,9 +190,9 @@
     "mpd_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Colors_SD_BTS/WDVLive/index.mpd",
     "license_url": "ff7b708fe5605ae58bd188fc23682d88:576d81e78c5f91a6eb1e568913cab59e",
     "headers": {
-      "cookie": "__hdnea__=st=1797422279~exp=1797443879~acl=/bpk-tv/Colors_SD_BTS/WDVLive/*~hmac=c11463004db377bb7d76f6c7fae2766938cfe394a3e63ff33f559082972c1faa"
+      "cookie": ""
     },
-    "expires_in": "1797443879"
+    "expires_in": ""
   },
   {
     "type": "dash",
@@ -205,9 +205,9 @@
     "mpd_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ColorsRishtey_BTS/WDVLive/index.mpd",
     "license_url": "190829c4e2b05b8ca547d2cd30ab3bba:a28225e91492ce2d6601874c701bf9bd",
     "headers": {
-      "cookie": "__hdnea__=st=1797422157~exp=1797443757~acl=/bpk-tv/ColorsRishtey_BTS/WDVLive/*~hmac=33e8143e0ecdd66f47fd57f87f69522b99097af0f3225c63d49bd930523c67cd"
+      "cookie": ""
     },
-    "expires_in": "1797443757"
+    "expires_in": ""
   },
   {
     "type": "dash",
@@ -220,9 +220,9 @@
     "mpd_url": "https://jiotvmblive.cdn.jio.com/bpk-tv/SonyPAL_MOB/WDVLive/index.mpd",
     "license_url": "5b5b4b88f3005b0489034d25478292eb:a401861fb99d6e41c9d9e309ca9837b3",
     "headers": {
-      "cookie": "__hdnea__=st=1797422026~exp=1797443626~acl=/bpk-tv/SonyPAL_BTS/WDVLive/*~hmac=2fac977b244c0ee67e21e19d94d4c0b9fdcc11e7378b24bcc560aeeb5b770271"
+      "cookie": ""
     },
-    "expires_in": "1797443626"
+    "expires_in": ""
   },
   {
     "type": "dash",
@@ -280,9 +280,9 @@
     "mpd_url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Nazara_MOB/WDVLive/index.mpd",
     "license_url": "531f0c69be995cc88d05324b15af383f:d8492685fcdc3d1367e86cfc5b685e07",
     "headers": {
-      "cookie": "__hdnea__=st=1797422246~exp=1797443846~acl=/bpk-tv/Nazara_BTS/WDVLive/*~hmac=54d21c2473f0623b4847443061072b27d53965257e300d97eb45c15eec0c02c3"
+      "cookie": ""
     },
-    "expires_in": "1797443846"
+    "expires_in": ""
   },
   {
     "type": "dash",
@@ -295,9 +295,9 @@
     "mpd_url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Shemaroo_TV_BTS/WDVLive/index.mpd",
     "license_url": "ca5769c7002a5baaa1a7213fb5b702f1:ca9b74278d4ab34a04dbeef64bc5e6dd",
     "headers": {
-      "cookie": "__hdnea__=st=1797422076~exp=1797443676~acl=/bpk-tv/Shemaroo_TV_BTS/WDVLive/*~hmac=a557ef40a8a04f969e255b72e04215a099008d8dd9a9b34c5fd90629c106fe12"
+      "cookie": ""
     },
-    "expires_in": "1797443676"
+    "expires_in": ""
   },
   {
     "type": "dash",
@@ -310,9 +310,9 @@
     "mpd_url": "https://streams.tangotv.in/SHEMAROOUMANG/ORIGIN/index.m3u8",
     "license_url": "2ba27f8e3a0350aa9bc40bb7ae07c83a:de1036911f7232a8f58d18bf6f21820b",
     "headers": {
-      "cookie": "__hdnea__=st=1797422424~exp=1797444024~acl=/*~hmac=428bf6a4f13327a10600e5a3cca136ab3a38a50fa32167f4c12241bdf284cc9f"
+      "cookie": ""
     },
-    "expires_in": "1797444024"
+    "expires_in": ""
   },
   {
     "type": "dash",
@@ -325,9 +325,9 @@
     "mpd_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/SUN_Neo_BTS/WDVLive/index.mpd",
     "license_url": "eb1144c7fd6e58a68123e7c586ce6e25:b03cb03960713d69ec37c0cded721fc5",
     "headers": {
-      "cookie": "__hdnea__=st=1797440228~exp=1797461828~acl=/*~hmac=e2abfecee2caa7c38ea3b7663cc3e92ff5abf9d9fe96c390ae94ef1e34cd24f2"
+      "cookie": ""
     },
-    "expires_in": "1797461828"
+    "expires_in": ""
   },
   {
     "type": "dash",
@@ -415,9 +415,9 @@
     "mpd_url": "https://jiotvmblive.cdn.jio.com/bpk-tv/DD_India_BTS/WDVLive/index.mpd",
     "license_url": "6a15ae6ac7895e0f9493b2e83ce48b1d:2ed12071946be834c01b5ceeaf799479",
     "headers": {
-      "cookie": "__hdnea__=st=1797422021~exp=1797443621~acl=/bpk-tv/DD_India_BTS/WDVLive/*~hmac=d70ce23d29f83aec8d3a583ef7139afe9ade19717ea67b97fd9662fcb8136b13"
+      "cookie": ""
     },
-    "expires_in": "1797443621"
+    "expires_in": ""
   },
   {
     "type": "dash",
@@ -520,9 +520,9 @@
     "mpd_url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Jio_Specials_HD_BTS/WDVLive/index.mpd",
     "license_url": "6017d0514d425fa38f6e80ba6dcc852f:0018944b00adf2078f62386f30c68b74",
     "headers": {
-      "cookie": "__hdnea__=st=1797440228~exp=1797461828~acl=/*~hmac=e2abfecee2caa7c38ea3b7663cc3e92ff5abf9d9fe96c390ae94ef1e34cd24f2"
+      "cookie": ""
     },
-    "expires_in": "1797461828"
+    "expires_in": ""
   },
   {
     "type": "dash",
@@ -610,9 +610,9 @@
     "mpd_url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Sony_Max_SD_MOB/WDVLive/index.mpd",
     "license_url": "6b10cbf1a7e157918c13d61dc00eba49:31f3aa0d7a85fa5a868fb5b3931ad9b3",
     "headers": {
-      "cookie": "__hdnea__=st=1797440228~exp=1797461828~acl=/*~hmac=e2abfecee2caa7c38ea3b7663cc3e92ff5abf9d9fe96c390ae94ef1e34cd24f2"
+      "cookie": ""
     },
-    "expires_in": "1797461828"
+    "expires_in": ""
   },
   {
     "type": "dash",
@@ -775,9 +775,9 @@
     "mpd_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/AndPictures_BTS/WDVLive/index.mpd",
     "license_url": "8dea532cabfe4f71ba20f62310e7949f:7a214a974e4f4d1d9bb66364d5f0cb92",
     "headers": {
-      "cookie": "__hdnea__=st=1797422033~exp=1797443633~acl=/bpk-tv/AndPictures_BTS/WDVLive/*~hmac=c7030cdb56001ebb2c00c3c04740c5544b75156a86c9e2c9011d7ef6aa33b620"
+      "cookie": ""
     },
-    "expires_in": "1797443633"
+    "expires_in": ""
   },
   {
     "type": "dash",
